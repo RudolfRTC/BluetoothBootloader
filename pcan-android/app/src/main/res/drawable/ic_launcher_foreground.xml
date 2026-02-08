@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- CAN bus icon - simple representation -->
+    <path
+        android:fillColor="#1565C0"
+        android:pathData="M54,27 C39.09,27 27,39.09 27,54 C27,68.91 39.09,81 54,81 C68.91,81 81,68.91 81,54 C81,39.09 68.91,27 54,27Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M40,50 L48,50 L48,58 L40,58Z M50,46 L58,46 L58,62 L50,62Z M60,50 L68,50 L68,58 L60,58Z M44,48 L44,44 L64,44 L64,48 M44,60 L44,64 L64,64 L64,60"
+        android:strokeWidth="1.5"
+        android:strokeColor="#FFFFFF" />
+</vector>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#1565C0</color>
+    <color name="primary_dark">#0D47A1</color>
+    <color name="accent">#FF6F00</color>
+    <color name="surface">#EEEEEE</color>
+    <color name="on_surface">#333333</color>
+    <color name="status_bg">#E0E0E0</color>
+    <color name="header_bg">#37474F</color>
+    <color name="header_text">#FFFFFF</color>
+    <color name="send_panel_bg">#F5F5F5</color>
+    <color name="tx_bg">#E3F2FD</color>
+    <color name="rx_text">#2E7D32</color>
+    <color name="tx_text">#1565C0</color>
+</resources>
