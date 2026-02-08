@@ -24,12 +24,6 @@ dependencies:
   # Permissions handling
   permission_handler: ^11.3.0
 
-  # Path utilities
-  path: ^1.9.0
-
-  # For CRC32 calculation
-  archive: ^3.6.0
-
 dev_dependencies:
   flutter_test:
     sdk: flutter
