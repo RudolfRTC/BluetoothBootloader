@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <!-- Toolbar -->
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@color/primary"
+        android:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar"
+        app:popupTheme="@style/ThemeOverlay.AppCompat.Light" />
+
+    <!-- Connection bar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="4dp"
+        android:background="@color/surface"
+        android:gravity="center_vertical">
+
+        <Button
+            android:id="@+id/btn_connect"
+            android:layout_width="wrap_content"
+            android:layout_height="36dp"
+            android:text="Connect"
+            android:textSize="12sp"
+            android:minWidth="80dp" />
+
+        <Spinner
+            android:id="@+id/sp_bitrate"
+            android:layout_width="130dp"
+            android:layout_height="36dp"
+            android:layout_marginStart="4dp" />
+
+        <Button
+            android:id="@+id/btn_bus_on_off"
+            android:layout_width="wrap_content"
+            android:layout_height="36dp"
+            android:text="Bus ON"
+            android:textSize="12sp"
+            android:layout_marginStart="4dp"
+            android:minWidth="80dp" />
+
+        <Button
+            android:id="@+id/btn_clear"
+            android:layout_width="wrap_content"
+            android:layout_height="36dp"
+            android:text="Clear"
+            android:textSize="12sp"
+            android:layout_marginStart="4dp"
+            android:minWidth="60dp" />
+    </LinearLayout>
+
+    <!-- Status bar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:paddingHorizontal="8dp"
+        android:paddingVertical="2dp"
+        android:background="@color/status_bg">
+
+        <TextView
+            android:id="@+id/tv_status"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Disconnected"
+            android:textSize="11sp"
+            android:textColor="@color/on_surface"
+            android:singleLine="true" />
+
+        <TextView
+            android:id="@+id/tv_msg_count"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Messages: 0"
+            android:textSize="11sp"
+            android:textColor="@color/on_surface" />
+    </LinearLayout>
+
+    <!-- Trace header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:paddingHorizontal="4dp"
+        android:paddingVertical="2dp"
+        android:background="@color/header_bg">
+
+        <TextView
+            android:layout_width="30dp"
+            android:layout_height="wrap_content"
+            android:text="#"
+            android:textSize="10sp"
+            android:textStyle="bold"
+            android:textColor="@color/header_text" />
+
+        <TextView
+            android:layout_width="80dp"
+            android:layout_height="wrap_content"
+            android:text="Time"
+            android:textSize="10sp"
+            android:textStyle="bold"
+            android:textColor="@color/header_text" />
+
+        <TextView
+            android:layout_width="26dp"
+            android:layout_height="wrap_content"
+            android:text="Dir"
+            android:textSize="10sp"
+            android:textStyle="bold"
+            android:textColor="@color/header_text" />
+
+        <TextView
+            android:layout_width="65dp"
+            android:layout_height="wrap_content"
+            android:text="ID"
+            android:textSize="10sp"
+            android:textStyle="bold"
+            android:textColor="@color/header_text" />
+
+        <TextView
+            android:layout_width="30dp"
+            android:layout_height="wrap_content"
+            android:text="Type"
+            android:textSize="10sp"
+            android:textStyle="bold"
+            android:textColor="@color/header_text" />
+
+        <TextView
+            android:layout_width="22dp"
+            android:layout_height="wrap_content"
+            android:text="DLC"
+            android:textSize="10sp"
+            android:textStyle="bold"
+            android:textColor="@color/header_text" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:text="Data"
+            android:textSize="10sp"
+            android:textStyle="bold"
+            android:textColor="@color/header_text" />
+    </LinearLayout>
+
+    <!-- CAN message trace (scrollable list) -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rv_trace"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="@android:color/white"
+        android:scrollbars="vertical" />
+
+    <!-- Send panel -->
+    <LinearLayout
+        android:id="@+id/send_panel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="4dp"
+        android:background="@color/send_panel_bg"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="ID:"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/et_can_id"
+            android:layout_width="70dp"
+            android:layout_height="36dp"
+            android:hint="1A0"
+            android:textSize="12sp"
+            android:inputType="textCapCharacters|textNoSuggestions"
+            android:maxLength="8"
+            android:fontFamily="monospace"
+            android:layout_marginStart="2dp"
+            android:padding="4dp"
+            android:background="@android:color/white" />
+
+        <CheckBox
+            android:id="@+id/cb_extended"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="EXT"
+            android:textSize="10sp"
+            android:layout_marginStart="2dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Data:"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:layout_marginStart="4dp" />
+
+        <EditText
+            android:id="@+id/et_data"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="36dp"
+            android:hint="DE AD BE EF"
+            android:textSize="12sp"
+            android:inputType="textCapCharacters|textNoSuggestions"
+            android:maxLength="23"
+            android:fontFamily="monospace"
+            android:layout_marginStart="2dp"
+            android:padding="4dp"
+            android:background="@android:color/white" />
+
+        <Button
+            android:id="@+id/btn_send"
+            android:layout_width="wrap_content"
+            android:layout_height="36dp"
+            android:text="Send"
+            android:textSize="12sp"
+            android:layout_marginStart="4dp"
+            android:minWidth="60dp" />
+    </LinearLayout>
+
+</LinearLayout>

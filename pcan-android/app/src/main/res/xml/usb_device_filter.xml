@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- PEAK-System PCAN-USB -->
+    <usb-device vendor-id="3186" product-id="12" />
+    <!-- PEAK-System PCAN-USB FD -->
+    <usb-device vendor-id="3186" product-id="13" />
+    <!-- PEAK-System PCAN-USB Pro -->
+    <usb-device vendor-id="3186" product-id="14" />
+    <!-- PEAK-System PCAN-USB Pro FD -->
+    <usb-device vendor-id="3186" product-id="16" />
+</resources>
