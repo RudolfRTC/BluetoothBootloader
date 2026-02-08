@@ -1,0 +1,31 @@
+# STM32 build artifacts
+stm32-bootloader/build/
+*.o
+*.elf
+*.hex
+*.bin
+*.map
+*.lst
+
+# Flutter / Dart
+mobile-app/.dart_tool/
+mobile-app/.packages
+mobile-app/.pub/
+mobile-app/build/
+mobile-app/.flutter-plugins
+mobile-app/.flutter-plugins-dependencies
+mobile-app/.metadata
+mobile-app/pubspec.lock
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Generated
+*.pyc
+__pycache__/
